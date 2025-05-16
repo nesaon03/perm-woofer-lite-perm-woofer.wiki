@@ -2,16 +2,15 @@ Welcome to the perm-woofer-lite-perm-woofer tut
 
 first step is to reinstall windows 10 or 11 22h2 make sure to fully clean your disk drives and delete it and format it
 
-second step flash bios (search up your motherboard brand how to flash bios)
-make sure not to login into your mircosoft account
+HOW TO REINSTALL WINDOWS (needed 8gb usb)
+https://youtu.be/nbGkPYtXtmA?si=c3dDdjrmaBovUZ0J
 
-third step install this follow things
-https://www.microsoft.com/en-in/download/details.aspx?id=35
-https://www.techpowerup.com/download/visual-c-redistributable-runtime-package-all-in-one/
-https://www.sordum.org/9480/defender-control-v2-1/
-https://www.sordum.org/9470/windows-update-blocker-v1-8/
-https://mega.nz/folder/mhpVRa7b#bEWT-mezhPsjwbCgFO6axw
-https://mega.nz/file/Lgpi3bxI#fjxcyX-HCLSmfpgkeq_7wxvUs2c9J8sLYhyWfB21w0s
+HOW TO FLASH BIOS
 
-after installing the needed drives
-you can now install the loader by contacting the owner
+GIGABYTE https://www.youtube.com/watch?v=DIIde3s02kM&t=101s
+
+ASUS https://www.youtube.com/watch?v=Em7SRaG3L_0&t=8s
+
+MSI https://www.youtube.com/watch?v=sKMub20CUNI
+
+ASROCK https://www.youtube.com/watch?v=dUCWRqOdLUw&feature=youtu.be
