@@ -1,5 +1,6 @@
 
 first step is to reinstall windows 10 or 11 22h2 make sure to fully clean your disk drives and delete it and format it
+if you wanna know how to reinstall windows go on the NEXT PAGE
 
 second step flash bios (search up your motherboard brand how to flash bios)
 make sure not to login into your mircosoft account
