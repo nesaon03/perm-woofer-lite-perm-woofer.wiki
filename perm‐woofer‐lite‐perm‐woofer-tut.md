@@ -4,7 +4,8 @@ first step is to reinstall windows 10 or 11 22h2 make sure to fully clean your d
 second step flash bios (search up your motherboard brand how to flash bios)
 make sure not to login into your mircosoft account
 
-third step install this follow things
+third step install this following things
+
 https://www.microsoft.com/en-in/download/details.aspx?id=35
 
 https://www.techpowerup.com/download/visual-c-redistributable-runtime-package-all-in-one/
